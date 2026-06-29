@@ -11,7 +11,17 @@ export const UserEventSchema = z.object({
     'coupon_applied',
     'exit_intent',
   ]),
-  metadata: z.record(z.any()).optional(),
+  metadata: z.object({
+    product: z.object({
+      id: z.string(),
+      name: z.string(),
+      price: z.number(),
+      sku: z.string(),
+      category: z.string()
+    }).optional(),
+    source: z.string().optional(),
+    device: z.string().optional()
+  }).optional(),
 });
 
 export type UserEvent = z.infer<typeof UserEventSchema>;
