@@ -1,5 +1,5 @@
 import { generateObject } from 'ai';
-import { openai } from '@ai-sdk/openai';
+import { google } from '@ai-sdk/google';
 import { NextResponse } from 'next/server';
 import { UserEvent, ShopperStateSchema } from '@/lib/schemas';
 
@@ -26,7 +26,7 @@ You must recommend a personalized nudge action to drive conversion.
 The events are provided chronologically.`;
 
     const { object: shopperState } = await generateObject({
-      model: openai('gpt-4o'),
+      model: google('gemini-2.5-flash'),
       schema: ShopperStateSchema,
       system: systemPrompt,
       prompt: `User Events:\n${JSON.stringify(events, null, 2)}`,
