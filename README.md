@@ -6,7 +6,7 @@ A robust, production-ready full-stack application built with Next.js 16 (App Rou
 
 - **Real-Time Simulation**: Native simulation controls to emulate standard ecommerce events (Page View, Add to Cart, Coupon Applied, Exit Intent).
 - **Zero-Flicker Debouncing**: Custom React `useReducer` and debouncing hooks to aggregate events and intelligently delay API requests to prevent backend flooding.
-- **AI-Powered Personalization**: Deep integration with the Vercel AI SDK and Google Gemini 1.5 Flash. The engine processes chronological event streams to output deterministic, strongly-typed JSON matching our rigorous Zod schemas.
+- **AI-Powered Personalization**: Deep integration with the Vercel AI SDK and Google Gemini 2.5 Flash. The engine processes chronological event streams to output deterministic, strongly-typed JSON matching our rigorous Zod schemas.
 - **Strict Data Contracts**: Shared Zod schemas (`UserEventSchema`, `ShopperStateSchema`) ensure end-to-end type safety between the client and the LLM.
 - **Robust End-to-End Testing**: Comprehensive test suite utilizing Playwright. Features both UI-driven debouncing tests (with mocked API routes) and direct API integration tests validating the live Gemini LLM responses against our structural schemas.
 
