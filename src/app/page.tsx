@@ -14,8 +14,8 @@ export default function Page() {
             <span className="material-symbols-outlined text-primary" data-icon="settings_input_component">settings_input_component</span>
             <h1 className="font-headline-md text-headline-md font-bold text-primary dark:text-on-primary">Engine Dashboard</h1>
           </div>
-          <div className="h-8 w-8 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant">
-            <img className="object-cover w-full h-full" alt="User avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4tSOf0coW32umqFJk-Am89_g8SnxTsPrcX9r3o003fVsyhNbdaf70O6QgyJdiNRj7xBtrifbp5rPYxbUwqxP4kPFLzPV83esrTUAWoxjLKocD_QHbEzLyfseeahgPaFrTKnK91oFRzc2a_jk0z8WDnTFjK_4tAtgaXtiwWZvjW9rYdUEPxgZhBwlS4W1VyLR0eePuPMtVsi-BxRT0NNq60CBBL-W8Qd3mKZKJGtiZW_J7RPXofb2lc47OomOHGizy3IpG0KgsXc8" />
+          <div className="h-8 w-8 rounded-full bg-primary text-on-primary flex items-center justify-center border border-outline-variant" aria-label="Demo user avatar">
+            <span className="text-label-sm font-bold" aria-hidden="true">DE</span>
           </div>
         </div>
       </header>
@@ -168,7 +168,7 @@ export default function Page() {
       <footer className="bg-surface-dim dark:bg-surface-container-low w-full bottom-0 border-t border-outline-variant mt-auto">
         <div className="flex flex-col md:flex-row justify-between items-center py-6 px-gutter max-w-container-max mx-auto gap-4">
           <div className="flex flex-col items-center md:items-start gap-1">
-            <span className="font-label-md text-label-md font-medium text-secondary dark:text-on-secondary-container">© 2024 Personalize AI Engine.</span>
+            <span className="font-label-md text-label-md font-medium text-secondary dark:text-on-secondary-container">© 2026 Personalize AI Engine.</span>
             <span className="font-label-sm text-label-sm opacity-80 text-secondary">Precision &amp; Flow Protocol.</span>
           </div>
           <nav className="flex gap-stack-md">
